@@ -1,0 +1,57 @@
+# Central configuration. Paths are relative to the repository root.
+paths:
+  raw_dir: data/raw/data_se
+  processed_dir: data/processed
+  db_path: data/app.db
+  models_dir: models
+  eval_dir: evaluation
+
+data:
+  # Official DHRD split (verified by scripts/01_profile_data.py): train = days 0-75, test = days 76-89.
+  official_train_end_day: 75
+  # Time windows. history = days [0, history_end]; targets = days [target_start, target_end].
+  windows:
+    ranker_train: {history_end: 47, target_start: 48, target_end: 61}
+    validation:   {history_end: 61, target_start: 62, target_end: 75}
+    test:         {history_end: 75, target_start: 76, target_end: 89}
+    serving:      {history_end: 89, target_start: 90, target_end: 90}   # app inference uses all real data
+  recent_days: 14          # window for "recent popularity" features
+  recency_half_life_days: 30
+
+segments:                  # by number of distinct orders in the history window
+  new: [0, 0]
+  limited: [1, 2]
+  established: [3, 1000000]
+
+retrieval:
+  feasibility_km: 8.0      # ~99th percentile of real customer-vendor distances
+  pool_size: 100
+  history_cap: 40          # max re-order candidates in the pool
+  popular_cap: 20          # local-popularity candidates for users with history
+  faiss_search_k: 600      # raw FAISS neighbours fetched before feasibility filtering
+  index_type: flat         # flat (exact inner product) or ivf
+  ivf_nlist: 256
+  ivf_nprobe: 16
+
+embeddings:
+  candidates:
+    - sentence-transformers/all-MiniLM-L6-v2
+    - sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  batch_size: 512
+  selection_k: 100         # candidate recall@k used to pick the model
+
+ranker:
+  negatives_per_positive: 10
+  seed: 42
+  model:
+    max_iter: 400
+    learning_rate: 0.05
+    max_leaf_nodes: 63
+    min_samples_leaf: 50
+    l2_regularization: 1.0
+
+evaluation:
+  k_list: [5, 10, 20]
+  main_k: 10
+  bootstrap_samples: 1000
+  seed: 42

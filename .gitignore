@@ -1,0 +1,28 @@
+# environments
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# data (never commit)
+data/raw/
+data/processed/
+data/*.db
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+
+# model artifacts (regenerate with scripts)
+models/*
+!models/README.md
+*.faiss
+*.index
+*.npy
+*.pkl
+*.joblib
+
+# evaluation outputs that are large
+evaluation/cache/
