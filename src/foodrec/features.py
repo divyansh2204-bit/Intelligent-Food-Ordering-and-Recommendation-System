@@ -35,8 +35,8 @@ COLD_FEATURES = ["src_pop", "i_pop_all", "i_pop_recent", "i_customers", "i_repea
                  "distance_km", "cuisine"]
 
 
-def _lookup(keys_table: np.ndarray, values: dict[str, np.ndarray], query: np.ndarray, default: dict[str, float]):
-    idx = pd.Index(keys_table).get_indexer(query)
+def _lookup(keys_table: pd.Index, values: dict[str, np.ndarray], query: np.ndarray, default: dict[str, float]):
+    idx = keys_table.get_indexer(query)
     hit = idx >= 0
     out = {}
     for name, arr in values.items():
@@ -56,15 +56,15 @@ class FeatureBuilder:
         n_i, n_v, n_c = cat.n, len(cat.vendor_ids), len(cat.cuisines)
         self.n_i, self.n_v, self.n_c = n_i, n_v, n_c
         ui, uv, uc = h.user_item, h.user_vendor, h.user_cuisine
-        self.ui_keys = ui.u.to_numpy(np.int64) * n_i + ui.i.to_numpy(np.int64)
+        self.ui_keys = pd.Index(ui.u.to_numpy(np.int64) * n_i + ui.i.to_numpy(np.int64))
         self.ui_vals = {"ui_count": ui["count"].to_numpy(np.float32),
                         "ui_days_since": (h.history_end - ui.last_day).to_numpy(np.float32),
                         "ui_score": ui.score.to_numpy(np.float32)}
-        self.uv_keys = uv.u.to_numpy(np.int64) * n_v + uv.v.to_numpy(np.int64)
+        self.uv_keys = pd.Index(uv.u.to_numpy(np.int64) * n_v + uv.v.to_numpy(np.int64))
         self.uv_vals = {"uv_count": uv["count"].to_numpy(np.float32),
                         "uv_days_since": (h.history_end - uv.last_day).to_numpy(np.float32),
                         "uv_score": uv.score.to_numpy(np.float32)}
-        self.uc_keys = uc.u.to_numpy(np.int64) * n_c + uc.c.to_numpy(np.int64)
+        self.uc_keys = pd.Index(uc.u.to_numpy(np.int64) * n_c + uc.c.to_numpy(np.int64))
         self.uc_vals = {"uc_n": uc.n.to_numpy(np.float32)}
         self.v_has_chain = cat.vendors.chain_id.notna().to_numpy(np.float32)
 
