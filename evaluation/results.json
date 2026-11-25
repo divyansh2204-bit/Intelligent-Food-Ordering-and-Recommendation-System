@@ -35,8 +35,8 @@
         "target_end": 75
       }
     },
-    "n_training_rows": 870614,
-    "positive_rate": 0.09114142432811785,
+    "n_training_rows": 870647,
+    "positive_rate": 0.09114141552201983,
     "n_training_users": 42695,
     "negatives_per_positive": 10
   },
@@ -63,23 +63,23 @@
     "without popularity": 0.2655248758095738,
     "popularity only": 0.23916993726446126,
     "full pool, size 50": 0.33838825091844665,
-    "full pool, size 200": 0.4669270899496362,
+    "full pool, size 200": 0.46683780423535043,
     "FAISS uncapped, similarity order (initial design)": 0.3661105578590058
   },
   "error_analysis": {
     "targets_total": 122582,
-    "hit_in_top_k": 0.22283858967874565,
-    "in_pool_ranked_below_k": 0.16536685647158636,
+    "hit_in_top_k": 0.22187596873929288,
+    "in_pool_ranked_below_k": 0.16632947741103915,
     "not_retrieved": 0.611794553849668,
     "not_retrieved_because_outside_radius": 0.014129317518069538,
     "target_type_share_and_hit_rate": {
       "repeat": {
         "share": 0.20982689138698993,
-        "hit_rate": 0.8822751837020334
+        "hit_rate": 0.8769099179658645
       },
       "new_to_user": {
         "share": 0.79017310861301,
-        "hit_rate": 0.04772818781552947
+        "hit_rate": 0.04793466926833297
       },
       "new_item": {
         "share": 0.03621249449348191,
@@ -87,51 +87,51 @@
       }
     },
     "users_with_zero_hits_at_k": {
-      "all": 0.6472805837871205,
+      "all": 0.6487576886615666,
       "new": 0.9042863727147027,
-      "limited": 0.6930942268365581,
-      "established": 0.447139145055281
+      "limited": 0.6949819097058361,
+      "established": 0.44933000458551997
     },
     "hit_rate_by_target_cuisine": {
       "pizza": {
         "targets": 23337,
-        "hit_rate": 0.25076059476368
+        "hit_rate": 0.2470326091614175
       },
       "burgare": {
         "targets": 16995,
-        "hit_rate": 0.20753162694910268
+        "hit_rate": 0.20541335686966755
       },
       "asiatiskt": {
         "targets": 12509,
-        "hit_rate": 0.24854105044368055
+        "hit_rate": 0.24742185626349028
       },
       "indiskt": {
         "targets": 9928,
-        "hit_rate": 0.213638195004029
+        "hit_rate": 0.21333601933924254
       },
       "sushi": {
         "targets": 8706,
-        "hit_rate": 0.20526073971973352
+        "hit_rate": 0.20709855272226052
       },
       "kaf\u00e9": {
         "targets": 6867,
-        "hit_rate": 0.2013979903888161
+        "hit_rate": 0.20431047036551625
       },
       "italienskt": {
         "targets": 5353,
-        "hit_rate": 0.19129460115822902
+        "hit_rate": 0.19110779002428543
       },
       "thai": {
         "targets": 5306,
-        "hit_rate": 0.22314361100640784
+        "hit_rate": 0.22088202035431587
       },
       "mexikanskt": {
         "targets": 3885,
-        "hit_rate": 0.24864864864864866
+        "hit_rate": 0.24633204633204633
       },
       "japanskt": {
         "targets": 3417,
-        "hit_rate": 0.20602868012876793
+        "hit_rate": 0.20573602575358502
       },
       "mellan\u00f6stern": {
         "targets": 3130,
@@ -139,29 +139,29 @@
       },
       "kebab": {
         "targets": 2205,
-        "hit_rate": 0.14285714285714285
+        "hit_rate": 0.14512471655328799
       },
       "svenskt": {
         "targets": 2201,
-        "hit_rate": 0.186278964107224
+        "hit_rate": 0.18809631985461153
       },
       "vegetariskt": {
         "targets": 1969,
-        "hit_rate": 0.34332148298628745
+        "hit_rate": 0.33214829862874556
       },
       "gatuk\u00f6k": {
         "targets": 1940,
-        "hit_rate": 0.31288659793814433
+        "hit_rate": 0.3118556701030928
       }
     },
     "recall_at_k_by_target_count": {
-      "1": 0.24169787765293382,
-      "2-3": 0.23254082229668635,
-      "4-6": 0.224863737012434,
-      "7+": 0.19830817576547774
+      "1": 0.24119850187265918,
+      "2-3": 0.23125542967572646,
+      "4-6": 0.22364162834270143,
+      "7+": 0.19779573248308369
     },
-    "users_two_stage_hit_reorder_miss": 0.017681165810533743,
-    "users_reorder_hit_two_stage_miss": 0.014969465817147644
+    "users_two_stage_hit_reorder_miss": 0.017284331665160167,
+    "users_reorder_hit_two_stage_miss": 0.016049736546220154
   },
-  "seconds": 165.9
+  "seconds": 149.8
 }

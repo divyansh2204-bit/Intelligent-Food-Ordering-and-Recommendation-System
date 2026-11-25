@@ -196,8 +196,11 @@ class History:
             return cand[:0]
         s = self.area_score(geohash)[cand]
         k = min(k, len(cand))
-        top = np.argpartition(-s, k - 1)[:k]
-        return cand[top[np.argsort(-s[top], kind="stable")]]
+        # deterministic: score descending, ties broken by catalogue index, independent of k
+        kth = np.partition(-s, k - 1)[k - 1]
+        sel = np.flatnonzero(-s <= kth)
+        order = np.lexsort((cand[sel], -s[sel]))[:k]
+        return cand[sel[order]]
 
     def popular_in_vendor(self, vendor_idx: int, mask: np.ndarray, k: int) -> np.ndarray:
         cand = np.flatnonzero((self.catalog.item_vendor == vendor_idx) & mask)
