@@ -1,5 +1,0 @@
-Metadata-Version: 2.4
-Name: foodrec
-Version: 0.1.0
-Summary: Two-stage (FAISS retrieval + learned ranking) food recommender on the Delivery Hero Recommendation Dataset (Stockholm)
-Requires-Python: >=3.11

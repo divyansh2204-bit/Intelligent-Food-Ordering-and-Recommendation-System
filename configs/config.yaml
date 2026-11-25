@@ -27,8 +27,16 @@ retrieval:
   feasibility_km: 8.0      # ~99th percentile of real customer-vendor distances
   pool_size: 100
   history_cap: 40          # max re-order candidates in the pool
+  vendor_cap: 30           # popular items from the user's previously used vendors
+  vendor_items_per_vendor: 10
   popular_cap: 20          # local-popularity candidates for users with history
   faiss_search_k: 600      # raw FAISS neighbours fetched before feasibility filtering
+  # Tuned on VALIDATION candidate recall (see docs/RECOMMENDATION_PIPELINE.md): uncapped similarity-ordered
+  # FAISS candidates crowd out better local-popularity candidates, so FAISS gets a capped slot and its
+  # semantic neighbourhood is ordered by local popularity.
+  faiss_cap: 10
+  faiss_order: popularity  # similarity | popularity
+  faiss_neighbourhood: 300
   index_type: flat         # flat (exact inner product) or ivf
   ivf_nlist: 256
   ivf_nprobe: 16

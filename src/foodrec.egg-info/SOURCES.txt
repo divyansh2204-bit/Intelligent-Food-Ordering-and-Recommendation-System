@@ -1,9 +1,0 @@
-pyproject.toml
-src/foodrec/__init__.py
-src/foodrec/config.py
-src/foodrec/data.py
-src/foodrec/geo.py
-src/foodrec.egg-info/PKG-INFO
-src/foodrec.egg-info/SOURCES.txt
-src/foodrec.egg-info/dependency_links.txt
-src/foodrec.egg-info/top_level.txt

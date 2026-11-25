@@ -26,3 +26,4 @@ models/*
 
 # evaluation outputs that are large
 evaluation/cache/
+*.egg-info/
