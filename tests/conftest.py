@@ -1,6 +1,6 @@
 """Test fixtures.
 
-The TOY fixture below is a hand-sized, DHRD-shaped dataset that exists only to unit-test code paths
+The TOY fixture below is a tiny, DHRD-shaped dataset that exists only to unit-test code paths
 with known answers. It is never used for training or evaluation. Integration tests use the real
 processed DHRD data and skip when it is not present.
 """

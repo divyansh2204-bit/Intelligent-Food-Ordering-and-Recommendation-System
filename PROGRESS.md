@@ -12,9 +12,9 @@ Resumable log for building the two-stage food recommender (see `docs/spec.md`, s
 | 4 | Embeddings (MiniLM vs multilingual), FAISS retrieval, candidate recall | done |
 | 5 | Ranking model (features, negative sampling, training) | done |
 | 6 | Full evaluation: segments, repeat vs new, bootstrap CIs, error analysis | done |
-| 7 | Streamlit app (home, browse, search, recs, cart, checkout, history, prefs, insights) | todo |
-| 8 | Tests (unit + integration) | todo |
-| 9 | Documentation (docs/*.md, README) | todo |
+| 7 | Streamlit app (home, browse, search, recs, cart, checkout, history, prefs, insights) | done |
+| 8 | Tests (unit + integration) | done |
+| 9 | Documentation (docs/*.md, README) | done |
 | 10 | Safety check of tracked files, create private GitHub repo, push | todo |
 
 ## Log
@@ -32,3 +32,9 @@ Resumable log for building the two-stage food recommender (see `docs/spec.md`, s
     NOTE: this experiment was motivated after seeing the first test run (archived in `evaluation/archive/v1_*`); the decision used validation numbers.
   - TEST (45,359 users): two-stage+cold-start ties re-order on Recall@10 (-0.0003 n.s.) / NDCG@10 (+0.0007 n.s.), wins MRR@10 (+0.0030) and new-to-user recall, loses repeat recall.
 - Next: Streamlit app (phase 7), tests (8), docs (9), push (10).
+- Phase 7: `app.py` (9 pages) + `src/foodrec/recommender.py` + `scripts/09_build_serving_artifacts.py`. All pages smoke-tested with streamlit AppTest;
+  torch+faiss macOS segfault fixed via OMP_NUM_THREADS=1 in app.py.
+- Phase 8: 43 tests passing (unit on toy fixture + integration on real data/artifacts). Found and fixed non-deterministic popularity ties; all results regenerated.
+- Phase 9: README + 8 docs. Final TEST numbers: two-stage+cold-start Recall@10 0.2315 vs re-order 0.2327 (-0.0013, sig.), NDCG@10 tie, MRR@10 +0.0017 (sig.).
+  DB rebuilt clean (no simulated test orders).
+- Next: phase 10 (tracked-file safety check, create private repo `two-stage-food-recommender`, push).
