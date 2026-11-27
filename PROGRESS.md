@@ -37,6 +37,6 @@ Resumable log for building the two-stage food recommender (see `docs/spec.md`, s
 - Phase 8: 43 tests passing (unit on toy fixture + integration on real data/artifacts). Found and fixed non-deterministic popularity ties; all results regenerated.
 - Phase 9: README + 8 docs. Final TEST numbers: two-stage+cold-start Recall@10 0.2315 vs re-order 0.2327 (-0.0013, sig.), NDCG@10 tie, MRR@10 +0.0017 (sig.).
   DB rebuilt clean (no simulated test orders).
-- Next: phase 10 (tracked-file safety check, create private repo `two-stage-food-recommender`, push).
-- Phase 10: safety grep printed nothing; private repo https://github.com/divyansh2204-bit/two-stage-food-recommender created and `main` pushed.
+- Next: phase 10 (tracked-file safety check, create private repo `Intelligent-Food-Ordering-and-Recommendation-System`, push).
+- Phase 10: safety grep printed nothing; private repo https://github.com/divyansh2204-bit/Intelligent-Food-Ordering-and-Recommendation-System created and `main` pushed.
 - All phases complete. Possible follow-ups: collaborative (co-occurrence/ALS) candidate source, time-of-day features, LambdaRank.
