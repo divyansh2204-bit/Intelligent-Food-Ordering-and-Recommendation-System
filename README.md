@@ -1,8 +1,8 @@
 # Intelligent Food Ordering and Recommendation System
 
-A two-stage food recommender (FAISS candidate retrieval + a learned scikit-learn ranker) and a Streamlit
-app for simulated ordering. It is built on **real food-delivery orders** from the Delivery Hero
-Recommendation Dataset (Stockholm).
+A food recommendation and simulated ordering application built with Streamlit. A two-stage pipeline retrieves candidate items with history, popularity and FAISS similarity search, then ranks them with a trained scikit-learn model.
+
+Training and offline evaluation use **real food-delivery orders** from the Stockholm subset of the Delivery Hero Recommendation Dataset.
 
 - **Stage 1, retrieval:** a candidate pool of 100 items per request. It combines the user's past items,
   popular items from restaurants they used before, local popularity, and Sentence-Transformer/FAISS
@@ -26,7 +26,7 @@ Recommendation Dataset (Stockholm).
 | **Re-order baseline** | **0.2327** | **0.1959** | 0.2342 | 0.3703 |
 | Two-stage + cold-start strategy | 0.2315 | 0.1955 | **0.2359** | **0.3982** |
 
-**Honest reading:** the two-stage system **does not beat** the re-order baseline on Recall@10, which
+**Results interpretation:** the two-stage system **does not beat** the re-order baseline on Recall@10, which
 re-recommends the customer's own past items:
 
 - **Recall@10:** paired difference −0.0013, 95% CI [−0.0025, −0.0001].
@@ -72,15 +72,19 @@ Requires macOS or Linux and Python 3.12. The first run downloads two public Hugg
 (about 0.6 GB).
 
 ```bash
+git clone https://github.com/divyansh2204-bit/Intelligent-Food-Ordering-and-Recommendation-System.git
+cd Intelligent-Food-Ordering-and-Recommendation-System
 python3.12 -m venv .venv
 .venv/bin/pip install --upgrade pip
 .venv/bin/pip install -r requirements.txt
 .venv/bin/pip install -e .
 
 # put the DHRD Stockholm files in data/raw/data_se/, then run the whole pipeline (~10 min on Apple Silicon):
+
 ./run_pipeline.sh
 
 # or step by step:
+
 .venv/bin/python scripts/01_ingest_and_validate.py     # prepare data: ingest + validate
 .venv/bin/python scripts/02_profile_data.py            # data profile report
 .venv/bin/python scripts/03_build_database.py          # SQLite database
@@ -106,7 +110,7 @@ configs/config.yaml     all parameters (windows, pool sizes, radius, model setti
 evaluation/             generated reports (data profile/validation, embedding selection, ranker
                         validation, test results; archive/ holds the first test run)
 tests/                  pytest unit + integration tests
-docs/                   architecture, database, pipeline, training, evaluation, explanations, interview prep
+docs/                   architecture, database, pipeline, training, evaluation and explanations
 data/, models/          generated, git-ignored
 ```
 
@@ -118,7 +122,6 @@ data/, models/          generated, git-ignored
 - [Model training](docs/MODEL_TRAINING.md)
 - [Evaluation methodology](docs/EVALUATION_METHODOLOGY.md)
 - [Project explanation](docs/PROJECT_EXPLANATION.md), which covers the concepts
-- [Interview preparation](docs/INTERVIEW_PREPARATION.md)
 - [Implementation report](docs/IMPLEMENTATION_REPORT.md)
 
 ## Limitations
