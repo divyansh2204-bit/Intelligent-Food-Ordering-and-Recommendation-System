@@ -2,6 +2,14 @@
 
 A food recommendation and simulated ordering application built with Streamlit. A two-stage pipeline retrieves candidate items with history, popularity and FAISS similarity search, then ranks them with a trained scikit-learn model.
 
+## Live demo
+
+**[Open the live app](https://intelligent-food-ordering-and-recommendation-system.streamlit.app/)**:
+browse restaurants, order as one of 30 demo customers (real DHRD Stockholm order histories,
+relabelled) or as a new customer, and get live two-stage recommendations with explanations,
+semantic search and the offline evaluation. Source: branch `streamlit-cloud-demo` (see
+`deploy/README.md`).
+
 Training and offline evaluation use **real food-delivery orders** from the Stockholm subset of the Delivery Hero Recommendation Dataset.
 
 - **Stage 1, retrieval:** a candidate pool of 100 items per request. It combines the user's past items,
