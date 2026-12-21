@@ -27,3 +27,7 @@ models/*
 # evaluation outputs that are large
 evaluation/cache/
 *.egg-info/
+
+# cloud demo: the bundle is committed, the real-ID mapping never is
+!deploy/bundle/**
+data/private/
