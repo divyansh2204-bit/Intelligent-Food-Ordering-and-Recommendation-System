@@ -13,4 +13,5 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
 markers = ["integration: needs processed data / trained artifacts (skipped if missing)"]

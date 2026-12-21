@@ -1,13 +1,18 @@
-pandas>=2.2,<3
-numpy>=1.26,<3
-scikit-learn>=1.5
-sentence-transformers>=3.0
-torch>=2.3
-faiss-cpu>=1.8
-SQLAlchemy>=2.0
-streamlit>=1.38
-plotly>=5.22
-pyarrow>=16
-pyyaml>=6
-joblib>=1.4
-pytest>=8
+# Streamlit Community Cloud environment for app.py (cloud demo branch).
+# Exact pins match the versions that produced the saved artifacts in deploy/bundle/.
+# For the full local pipeline (training, evaluation, tests) use requirements-local.txt instead.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+streamlit==1.67.0
+scikit-learn==1.9.1
+faiss-cpu==1.16.0
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+SQLAlchemy==2.1.9
+plotly==7.2.0
+PyYAML==6.0.4
+joblib==1.6.0
+pyarrow==26.0.1
+sentence-transformers==6.3.0
+transformers==5.24.1
