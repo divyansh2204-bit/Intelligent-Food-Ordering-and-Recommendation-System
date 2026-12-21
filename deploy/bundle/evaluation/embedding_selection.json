@@ -1,0 +1,31 @@
+{
+  "window": {
+    "name": "validation",
+    "history_end": 61,
+    "target_start": 62,
+    "target_end": 75
+  },
+  "k": 100,
+  "n_users": 40478,
+  "n_warm_users": 27786,
+  "models": {
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "faiss_only_candidate_recall@k_warm": 0.19879446020927605,
+      "faiss_only_candidate_recall@k_new_to_user_targets": 0.04275632098397937,
+      "faiss_only_candidate_recall@k_new_item_targets": 0.023785761809713906,
+      "full_pool_candidate_recall_all": 0.25225244721611456,
+      "full_pool_candidate_recall_warm": 0.3173071825922792,
+      "seconds": 16.4
+    },
+    "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
+      "faiss_only_candidate_recall@k_warm": 0.1480257339001404,
+      "faiss_only_candidate_recall@k_new_to_user_targets": 0.03036229603528735,
+      "faiss_only_candidate_recall@k_new_item_targets": 0.017964071856287425,
+      "full_pool_candidate_recall_all": 0.2475814611725312,
+      "full_pool_candidate_recall_warm": 0.310502598518567,
+      "seconds": 16.2
+    }
+  },
+  "selected": "sentence-transformers/all-MiniLM-L6-v2",
+  "criterion": "highest FAISS-only candidate recall@k on validation warm users"
+}

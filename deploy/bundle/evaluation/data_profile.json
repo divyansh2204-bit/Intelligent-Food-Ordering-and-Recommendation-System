@@ -1,0 +1,67 @@
+{
+  "rows_order_product": 741519,
+  "raw_rows": 756738,
+  "orders": 400000,
+  "customers": 122931,
+  "products_catalogue": 111046,
+  "products_ordered": 41695,
+  "vendors": 1148,
+  "day_range": [
+    0,
+    89
+  ],
+  "split": {
+    "train_days": [
+      0,
+      75
+    ],
+    "test_days": [
+      76,
+      89
+    ],
+    "train_orders": 325937,
+    "test_orders": 74063,
+    "train_customers": 109544,
+    "test_customers": 46264,
+    "test_customers_seen_in_train": 32877,
+    "test_customers_new": 13387,
+    "test_rows_item_unseen_in_train": 0.03455704614665566
+  },
+  "item_kinds": {
+    "item": {
+      "catalogue": 78257,
+      "ordered_units": 731804
+    },
+    "zero_price_addon": {
+      "catalogue": 30079,
+      "ordered_units": 860
+    },
+    "modifier": {
+      "catalogue": 1630,
+      "ordered_units": 9362
+    },
+    "generic_option": {
+      "catalogue": 1080,
+      "ordered_units": 14712
+    }
+  },
+  "cuisines": 40,
+  "vendors_with_chain": 425,
+  "distance_km_percentiles": {
+    "p50": 0.0,
+    "p90": 4.886495799810223,
+    "p95": 5.485628566837154,
+    "p99": 7.473701879451283,
+    "p99.9": 741.8937824032574
+  },
+  "orders_within_feasibility_km": 0.9918025,
+  "repeat": {
+    "warm_test_rows_repeat_item": 0.3016938688891461,
+    "warm_test_rows_repeat_vendor": 0.4895917737392445
+  },
+  "test_customer_segments": {
+    "established (3+)": 19897,
+    "new": 13387,
+    "limited (1-2)": 12980
+  }
+}

@@ -1,0 +1,280 @@
+[
+ {
+  "customer_id": "guest-new-user",
+  "label": "New customer (no history)",
+  "segment": "new",
+  "n_orders": 0,
+  "geohash": "u6scd",
+  "is_dataset_user": false
+ },
+ {
+  "customer_id": "Demo customer A",
+  "label": "Demo customer A (regular, 4 orders, mostly pizza)",
+  "segment": "established",
+  "group": "regular",
+  "n_orders": 4,
+  "geohash": "u6sc1",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer B",
+  "label": "Demo customer B (light user, 2 orders, mostly libanesiskt)",
+  "segment": "limited",
+  "group": "light user",
+  "n_orders": 2,
+  "geohash": "u6scd",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer C",
+  "label": "Demo customer C (re-orderer, 16 orders, mostly burgare)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 16,
+  "geohash": "u6sc9",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer D",
+  "label": "Demo customer D (regular, 6 orders, mostly vegetariskt)",
+  "segment": "established",
+  "group": "regular",
+  "n_orders": 6,
+  "geohash": "u6sce",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer E",
+  "label": "Demo customer E (regular, 15 orders, mostly sallad)",
+  "segment": "established",
+  "group": "regular",
+  "n_orders": 15,
+  "geohash": "u6scd",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer F",
+  "label": "Demo customer F (light user, 3 orders, mostly pizza)",
+  "segment": "established",
+  "group": "light user",
+  "n_orders": 3,
+  "geohash": "u6sbb",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer G",
+  "label": "Demo customer G (re-orderer, 18 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 18,
+  "geohash": "u6sce",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer H",
+  "label": "Demo customer H (light user, 2 orders, mostly burgare)",
+  "segment": "limited",
+  "group": "light user",
+  "n_orders": 2,
+  "geohash": "u6sc2",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer I",
+  "label": "Demo customer I (regular, 15 orders, mostly burgare)",
+  "segment": "established",
+  "group": "regular",
+  "n_orders": 15,
+  "geohash": "u6sc7",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer J",
+  "label": "Demo customer J (explorer, 4 orders, mostly sushi)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 4,
+  "geohash": "u6sc5",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer K",
+  "label": "Demo customer K (light user, 2 orders, mostly gatukök)",
+  "segment": "limited",
+  "group": "light user",
+  "n_orders": 2,
+  "geohash": "u6s9x",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer L",
+  "label": "Demo customer L (light user, 3 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "light user",
+  "n_orders": 3,
+  "geohash": "u6scd",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer M",
+  "label": "Demo customer M (explorer, 6 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 6,
+  "geohash": "u6scq",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer N",
+  "label": "Demo customer N (re-orderer, 15 orders, mostly burgare)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 15,
+  "geohash": "u6sc9",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer O",
+  "label": "Demo customer O (light user, 3 orders, mostly burgare)",
+  "segment": "established",
+  "group": "light user",
+  "n_orders": 3,
+  "geohash": "u6sc5",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer P",
+  "label": "Demo customer P (re-orderer, 9 orders, mostly mexikanskt)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 9,
+  "geohash": "u6sc1",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer Q",
+  "label": "Demo customer Q (re-orderer, 16 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 16,
+  "geohash": "u6sc4",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer R",
+  "label": "Demo customer R (explorer, 12 orders, mostly kött)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 12,
+  "geohash": "u6sce",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer S",
+  "label": "Demo customer S (light user, 3 orders, mostly pizza)",
+  "segment": "established",
+  "group": "light user",
+  "n_orders": 3,
+  "geohash": "u6sc2",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer T",
+  "label": "Demo customer T (light user, 2 orders, mostly burgare)",
+  "segment": "limited",
+  "group": "light user",
+  "n_orders": 2,
+  "geohash": "u6sc9",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer U",
+  "label": "Demo customer U (explorer, 9 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 9,
+  "geohash": "u6sce",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer V",
+  "label": "Demo customer V (explorer, 4 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 4,
+  "geohash": "u6scf",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer W",
+  "label": "Demo customer W (explorer, 26 orders, mostly burgare)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 26,
+  "geohash": "u6scm",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer X",
+  "label": "Demo customer X (regular, 8 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "regular",
+  "n_orders": 8,
+  "geohash": "u6sc9",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer Y",
+  "label": "Demo customer Y (re-orderer, 14 orders, mostly indiskt)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 14,
+  "geohash": "u6sc2",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer Z",
+  "label": "Demo customer Z (re-orderer, 13 orders, mostly gatukök)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 13,
+  "geohash": "u6sc4",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer AA",
+  "label": "Demo customer AA (regular, 12 orders, mostly indiskt)",
+  "segment": "established",
+  "group": "regular",
+  "n_orders": 12,
+  "geohash": "u6sc6",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer AB",
+  "label": "Demo customer AB (re-orderer, 14 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "re-orderer",
+  "n_orders": 14,
+  "geohash": "u6sce",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer AC",
+  "label": "Demo customer AC (explorer, 6 orders, mostly asiatiskt)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 6,
+  "geohash": "u6sc3",
+  "is_dataset_user": true
+ },
+ {
+  "customer_id": "Demo customer AD",
+  "label": "Demo customer AD (explorer, 4 orders, mostly gatukök)",
+  "segment": "established",
+  "group": "explorer",
+  "n_orders": 4,
+  "geohash": "u6scc",
+  "is_dataset_user": true
+ }
+]

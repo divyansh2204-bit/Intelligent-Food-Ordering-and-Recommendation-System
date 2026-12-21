@@ -1,0 +1,9 @@
+{
+  "sha256": "ed9c6aa7ad42befe36b920ca27e22e876ad255d29197b9f776b52c6528575a0a",
+  "bytes": 120202880,
+  "parts": [
+    "all-MiniLM-L6-v2.npy.part00",
+    "all-MiniLM-L6-v2.npy.part01",
+    "all-MiniLM-L6-v2.npy.part02"
+  ]
+}

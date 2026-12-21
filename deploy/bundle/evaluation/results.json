@@ -1,0 +1,167 @@
+{
+  "window": {
+    "name": "test",
+    "history_end": 75,
+    "target_start": 76,
+    "target_end": 89
+  },
+  "n_users": 45359,
+  "segments": {
+    "established": 19627,
+    "new": 13018,
+    "limited": 12714
+  },
+  "n_targets": 122582,
+  "mean_targets_per_user": 2.7024846226768666,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "ranker": "hgb",
+  "ranker_meta": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "trained_on_windows": [
+      "ranker_train",
+      "validation"
+    ],
+    "windows": {
+      "ranker_train": {
+        "name": "ranker_train",
+        "history_end": 47,
+        "target_start": 48,
+        "target_end": 61
+      },
+      "validation": {
+        "name": "validation",
+        "history_end": 61,
+        "target_start": 62,
+        "target_end": 75
+      }
+    },
+    "n_training_rows": 870647,
+    "positive_rate": 0.09114141552201983,
+    "n_training_users": 42695,
+    "negatives_per_positive": 10
+  },
+  "retrieval": {
+    "feasibility_km": 8.0,
+    "pool_size": 100,
+    "history_cap": 40,
+    "vendor_cap": 30,
+    "vendor_items_per_vendor": 10,
+    "popular_cap": 20,
+    "faiss_search_k": 600,
+    "faiss_cap": 10,
+    "faiss_order": "popularity",
+    "faiss_neighbourhood": 300,
+    "index_type": "flat",
+    "ivf_nlist": 256,
+    "ivf_nprobe": 16
+  },
+  "ablation_candidate_recall_10k_users": {
+    "full pool": 0.3955610573083868,
+    "without faiss": 0.39356191654862543,
+    "without vendor": 0.3677987039264747,
+    "without history": 0.3619651060672189,
+    "without popularity": 0.2655248758095738,
+    "popularity only": 0.23916993726446126,
+    "full pool, size 50": 0.33838825091844665,
+    "full pool, size 200": 0.46683780423535043,
+    "FAISS uncapped, similarity order (initial design)": 0.3661105578590058
+  },
+  "error_analysis": {
+    "targets_total": 122582,
+    "hit_in_top_k": 0.22187596873929288,
+    "in_pool_ranked_below_k": 0.16632947741103915,
+    "not_retrieved": 0.611794553849668,
+    "not_retrieved_because_outside_radius": 0.014129317518069538,
+    "target_type_share_and_hit_rate": {
+      "repeat": {
+        "share": 0.20982689138698993,
+        "hit_rate": 0.8769099179658645
+      },
+      "new_to_user": {
+        "share": 0.79017310861301,
+        "hit_rate": 0.04793466926833297
+      },
+      "new_item": {
+        "share": 0.03621249449348191,
+        "hit_rate": 0.0
+      }
+    },
+    "users_with_zero_hits_at_k": {
+      "all": 0.6487576886615666,
+      "new": 0.9042863727147027,
+      "limited": 0.6949819097058361,
+      "established": 0.44933000458551997
+    },
+    "hit_rate_by_target_cuisine": {
+      "pizza": {
+        "targets": 23337,
+        "hit_rate": 0.2470326091614175
+      },
+      "burgare": {
+        "targets": 16995,
+        "hit_rate": 0.20541335686966755
+      },
+      "asiatiskt": {
+        "targets": 12509,
+        "hit_rate": 0.24742185626349028
+      },
+      "indiskt": {
+        "targets": 9928,
+        "hit_rate": 0.21333601933924254
+      },
+      "sushi": {
+        "targets": 8706,
+        "hit_rate": 0.20709855272226052
+      },
+      "kaf\u00e9": {
+        "targets": 6867,
+        "hit_rate": 0.20431047036551625
+      },
+      "italienskt": {
+        "targets": 5353,
+        "hit_rate": 0.19110779002428543
+      },
+      "thai": {
+        "targets": 5306,
+        "hit_rate": 0.22088202035431587
+      },
+      "mexikanskt": {
+        "targets": 3885,
+        "hit_rate": 0.24633204633204633
+      },
+      "japanskt": {
+        "targets": 3417,
+        "hit_rate": 0.20573602575358502
+      },
+      "mellan\u00f6stern": {
+        "targets": 3130,
+        "hit_rate": 0.19552715654952077
+      },
+      "kebab": {
+        "targets": 2205,
+        "hit_rate": 0.14512471655328799
+      },
+      "svenskt": {
+        "targets": 2201,
+        "hit_rate": 0.18809631985461153
+      },
+      "vegetariskt": {
+        "targets": 1969,
+        "hit_rate": 0.33214829862874556
+      },
+      "gatuk\u00f6k": {
+        "targets": 1940,
+        "hit_rate": 0.3118556701030928
+      }
+    },
+    "recall_at_k_by_target_count": {
+      "1": 0.24119850187265918,
+      "2-3": 0.23125542967572646,
+      "4-6": 0.22364162834270143,
+      "7+": 0.19779573248308369
+    },
+    "users_two_stage_hit_reorder_miss": 0.017284331665160167,
+    "users_reorder_hit_two_stage_miss": 0.016049736546220154
+  },
+  "seconds": 149.8
+}

@@ -1,0 +1,2187 @@
+{
+ "history_end_day": 75,
+ "test_days": [
+  76,
+  89
+ ],
+ "customers": {
+  "Demo customer S": {
+   "geohash": "u6sc2",
+   "ordered": [
+    {
+     "name": "GROM Double Dessert Deal",
+     "restaurant": "722c2b24",
+     "cuisine": "unknown",
+     "ordered_before": false
+    },
+    {
+     "name": "Vitlöksås",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Vitlöksås",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "in_test_orders": true
+    },
+    {
+     "name": "Coca-Cola Zero 2 liter",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola original taste 33 cl",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola 2L",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pommes Frites",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vitlökssås 10 cl",
+     "restaurant": "41aff3e0",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kebabrulle",
+     "restaurant": "afd216d7",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vitlök",
+     "restaurant": "4fb329a7",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "The Original Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer Q": {
+   "geohash": "u6sc4",
+   "ordered": [
+    {
+     "name": "Mellan Sushi - 11 Bitar",
+     "restaurant": "bfbb3c40",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Avokado Sushi - 8 bitar",
+     "restaurant": "bfbb3c40",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Avokado Sushi - 8 bitar",
+     "restaurant": "bfbb3c40",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Mellan Sushi - 11 Bitar",
+     "restaurant": "bfbb3c40",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Chicken Tikka Sizzler",
+     "restaurant": "680077b4",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Yoki Sabai",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chicken Tikka Masala",
+     "restaurant": "680077b4",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Stor Sushi - 14 Bitar",
+     "restaurant": "bfbb3c40",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kyckling",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Spicy Tuna Rullar",
+     "restaurant": "bfbb3c40",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pappardelle A´ La Chef",
+     "restaurant": "382352cd",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer N": {
+   "geohash": "u6sc9",
+   "ordered": [
+    {
+     "name": "Umami Bacon Burger mål",
+     "restaurant": "097ddd71",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Crispy Chicken 'n' Bacon mål",
+     "restaurant": "097ddd71",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Kyckling med Bröd Meny",
+     "restaurant": "ddecbed4",
+     "cuisine": "mellanöstern",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Vitlökssnaan",
+     "restaurant": "3c4c73c7",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Cashewnötter Med Panerad Kyckling",
+     "restaurant": "a0c48005",
+     "cuisine": "thai",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pepsi Max 33 cl",
+     "restaurant": "3c4c73c7",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kyckling med Bröd Meny",
+     "restaurant": "ddecbed4",
+     "cuisine": "mellanöstern",
+     "in_test_orders": true
+    },
+    {
+     "name": "Pepsi 33 cl",
+     "restaurant": "3c4c73c7",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vegetariska Vårrullar",
+     "restaurant": "a0c48005",
+     "cuisine": "thai",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kofta Curry",
+     "restaurant": "3c4c73c7",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Twister Chicken Wrap",
+     "restaurant": "f7654506",
+     "cuisine": "amerikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Gyros med Pitabröd",
+     "restaurant": "ddecbed4",
+     "cuisine": "mellanöstern",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "54c2d9e4",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer U": {
+   "geohash": "u6sce",
+   "ordered": [
+    {
+     "name": "OLW Cheez doodles 160 g",
+     "restaurant": "70f97a07",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Mjölkchoklad",
+     "restaurant": "70f97a07",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Malaco gott och blandat 160g",
+     "restaurant": "70f97a07",
+     "cuisine": "pizza",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Chicken Mango & Avo Bowl",
+     "restaurant": "bd08c5a3",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Satay Gai",
+     "restaurant": "6f08e654",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "The Gyro Chicken Bowl",
+     "restaurant": "6df26d95",
+     "cuisine": "vegetariskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Mexikansk med quinoa och chipotleröra bowl",
+     "restaurant": "61f89c84",
+     "cuisine": "sallad",
+     "in_test_orders": false
+    },
+    {
+     "name": "Bun Thit Xao Xa",
+     "restaurant": "cc733dd0",
+     "cuisine": "vietnam-esiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Power Salad",
+     "restaurant": "bd08c5a3",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pad Thai",
+     "restaurant": "6f08e654",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Khao Pad",
+     "restaurant": "6f08e654",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Papea Thod Vego",
+     "restaurant": "6f08e654",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "The Gym Salad",
+     "restaurant": "6df26d95",
+     "cuisine": "vegetariskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer R": {
+   "geohash": "u6sce",
+   "ordered": [
+    {
+     "name": "Tikka Masala",
+     "restaurant": "0b8fa4cb",
+     "cuisine": "indiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Thailändsk Wok",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Stekta Nudlar",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Lasoni Naan",
+     "restaurant": "0b8fa4cb",
+     "cuisine": "indiskt",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Favoritsås",
+     "restaurant": "1896ce85",
+     "cuisine": "kött",
+     "in_test_orders": false
+    },
+    {
+     "name": "Grillad Kycklingfilé",
+     "restaurant": "1896ce85",
+     "cuisine": "kött",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pasta all Pronto",
+     "restaurant": "e226a37a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Patata Harra",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Grillad Kyckling",
+     "restaurant": "8d6147ac",
+     "cuisine": "sallad",
+     "in_test_orders": false
+    },
+    {
+     "name": "Shish Kafta",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pappadelle Con Fileto Di Manzo",
+     "restaurant": "56e78947",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Arnabit Beltoum",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kebbe Trablousie",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Fattoush",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer V": {
+   "geohash": "u6scf",
+   "ordered": [
+    {
+     "name": "Kebabrulle",
+     "restaurant": "d64c60fc",
+     "cuisine": "mellanöstern",
+     "ordered_before": false
+    },
+    {
+     "name": "Trocadero 33 cl",
+     "restaurant": "d64c60fc",
+     "cuisine": "mellanöstern",
+     "ordered_before": false
+    },
+    {
+     "name": "Zingo 33 cl",
+     "restaurant": "d64c60fc",
+     "cuisine": "mellanöstern",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Margherita",
+     "restaurant": "bbdba642",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Spicy Tuna Roll",
+     "restaurant": "89559695",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Spicy Shake Roll",
+     "restaurant": "89559695",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Ebi Roll",
+     "restaurant": "89559695",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Toku Joo",
+     "restaurant": "89559695",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Philadelphia Roll",
+     "restaurant": "89559695",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Diavola",
+     "restaurant": "bbdba642",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vesuvio",
+     "restaurant": "bbdba642",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pepsi Max 33 cl",
+     "restaurant": "89559695",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Capricciosa",
+     "restaurant": "bbdba642",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer Z": {
+   "geohash": "u6sc4",
+   "ordered": [
+    {
+     "name": "Dippsås",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "ordered_before": true
+    },
+    {
+     "name": "Mozzarellasticks",
+     "restaurant": "e3584f5f",
+     "cuisine": "pizza",
+     "ordered_before": true
+    },
+    {
+     "name": "Lökringar",
+     "restaurant": "e3584f5f",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "BBQ Chicken Wings",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "ordered_before": false
+    },
+    {
+     "name": "Mozzarella Sticks 4st",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "ordered_before": true
+    },
+    {
+     "name": "Chili Cheese Nuggets",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Mozzarella Sticks 4st",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "in_test_orders": true
+    },
+    {
+     "name": "Hummus Bel Falafel",
+     "restaurant": "7de772f3",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Amos Sandwich Falafel",
+     "restaurant": "7de772f3",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chili Cheese Nuggets",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "in_test_orders": true
+    },
+    {
+     "name": "Ben & Jerry's Cookie Dough 500ml",
+     "restaurant": "4d63a425",
+     "cuisine": "thai",
+     "in_test_orders": false
+    },
+    {
+     "name": "Dippsås",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "in_test_orders": true
+    },
+    {
+     "name": "Coca-Cola original taste 33 cl",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola 2l",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Mozzarellasticks",
+     "restaurant": "e3584f5f",
+     "cuisine": "pizza",
+     "in_test_orders": true
+    },
+    {
+     "name": "Vegan Cambo",
+     "restaurant": "0cd2f379",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer G": {
+   "geohash": "u6sce",
+   "ordered": [
+    {
+     "name": "Spicy Lime Chicken",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Kyckling - Bowl",
+     "restaurant": "b8ff9a8c",
+     "cuisine": "mellanöstern",
+     "ordered_before": false
+    },
+    {
+     "name": "Egg Fried Rice",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "b8ff9a8c",
+     "cuisine": "mellanöstern",
+     "ordered_before": false
+    },
+    {
+     "name": "Sweet Hoisin Duck",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Spicy Lime Chicken",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Egg Fried Rice",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "3 Cookies",
+     "restaurant": "88975f71",
+     "cuisine": "smörgåsar",
+     "in_test_orders": false
+    },
+    {
+     "name": "Orange Chicken",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pork Gyoza",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Sweet Hoisin Duck",
+     "restaurant": "ba11e876",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Peshwari Naan",
+     "restaurant": "854caa6d",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Lime Balti",
+     "restaurant": "854caa6d",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Sprite Zero 33 cl",
+     "restaurant": "1f8370da",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Stekta Nudlar",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer AD": {
+   "geohash": "u6scc",
+   "ordered": [
+    {
+     "name": "OG Animal Style Fries Large",
+     "restaurant": "0ecfc452",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Bonaqua Citron",
+     "restaurant": "0ecfc452",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Coca-Cola",
+     "restaurant": "0ecfc452",
+     "cuisine": "burgare",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Högrevsburgare Meny",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vitlöksdressing",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Festis Cactus lime 50 cl",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chilibearnaise",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chili cheese Nuggets",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Festis guanabana pineapple 50cl",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Ramlösa Citron 33 cl",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Cheddar cheese (Habanero/stark)",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chipotlemayo",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    },
+    {
+     "name": "Mozzarella sticks",
+     "restaurant": "b2ed3495",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer A": {
+   "geohash": "u6sc1",
+   "ordered": [
+    {
+     "name": "Papagalo",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Billy Special",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Billy Special",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "in_test_orders": true
+    },
+    {
+     "name": "Coca-Cola Zero 50 cl",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Hawaii",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola original taste 50 cl",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Ceasarsallad",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Sub 30 cm - Meny",
+     "restaurant": "a6f83021",
+     "cuisine": "smörgåsar",
+     "in_test_orders": false
+    },
+    {
+     "name": "Ramlösa Granatäpple 33 cl",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Fanta Exotic 33cl",
+     "restaurant": "64a3af0f",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "The Original Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Grilloumi Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer W": {
+   "geohash": "u6scm",
+   "ordered": [
+    {
+     "name": "Goong Thod",
+     "restaurant": "b6084ecd",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Long Hao Gao",
+     "restaurant": "b6084ecd",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Papea Thod Vego",
+     "restaurant": "b6084ecd",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Coca-Cola 2 liter",
+     "restaurant": "7282de57",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Bearnaisesås 10 cl",
+     "restaurant": "7282de57",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Mixrulle",
+     "restaurant": "7282de57",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kanon",
+     "restaurant": "7282de57",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola original taste 33 cl",
+     "restaurant": "8a229d73",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    },
+    {
+     "name": "Bearnaisesås",
+     "restaurant": "4dc46e0f",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Gyrosrulle",
+     "restaurant": "7282de57",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola original taste 2 l",
+     "restaurant": "661c1842",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chilibearnaisesås",
+     "restaurant": "8a229d73",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    },
+    {
+     "name": "Papea Thod",
+     "restaurant": "b6084ecd",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer J": {
+   "geohash": "u6sc5",
+   "ordered": [
+    {
+     "name": "Fries",
+     "restaurant": "dbf1dff9",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Fried Side Majs",
+     "restaurant": "dbf1dff9",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Strawberry Very-Berry",
+     "restaurant": "dbf1dff9",
+     "cuisine": "burgare",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Phad Goong Gai",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Popia Tood",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Gai Chup Pheng Tood",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Popia Tood Gai",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kyckling",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola original taste 33 cl",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Goong Hom Pha",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Satay Gai",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    },
+    {
+     "name": "Mellan Sushi",
+     "restaurant": "4790e97d",
+     "cuisine": "sushi",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer P": {
+   "geohash": "u6sc1",
+   "ordered": [
+    {
+     "name": "The Original Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Quesadilla",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Nachos",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Nachos",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Quesadilla",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "The Original Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Grilloumi Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Caribbean Chicken Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pulled Pork Taco",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Hot Quesadilla",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Hot Nacho Plate",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Churro Nacho",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Loka Naturell 33 cl",
+     "restaurant": "9490525c",
+     "cuisine": "mexikanskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer I": {
+   "geohash": "u6sc7",
+   "ordered": [
+    {
+     "name": "Guldmenyn Extra",
+     "restaurant": "45cc5e5d",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Gai Saté",
+     "restaurant": "493a1358",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Friterad Kyckling",
+     "restaurant": "493a1358",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Coca-Cola original taste 33 cl",
+     "restaurant": "c008b18f",
+     "cuisine": "franskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Guldmenyn Extra",
+     "restaurant": "45cc5e5d",
+     "cuisine": "burgare",
+     "in_test_orders": true
+    },
+    {
+     "name": "Yakiniku",
+     "restaurant": "8737bfb6",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Baguette Américaine",
+     "restaurant": "c008b18f",
+     "cuisine": "franskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kött & grönsaker",
+     "restaurant": "5dff1181",
+     "cuisine": "kinesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chicken Korma",
+     "restaurant": "96695f89",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Le Double Cheese Burger",
+     "restaurant": "c008b18f",
+     "cuisine": "franskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vitlöksnaan",
+     "restaurant": "96695f89",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "1. Friterad Vårrulle",
+     "restaurant": "5dff1181",
+     "cuisine": "kinesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Full English",
+     "restaurant": "21e85aa9",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer AB": {
+   "geohash": "u6sce",
+   "ordered": [
+    {
+     "name": "Yakiniku",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Stekt Ris Kycklingfile",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Stekta Dumplings m. kyckling",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Wokad Fläskfilé",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Crispy Chicken Salad Bowl mål",
+     "restaurant": "4faa3a84",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Spicy Chicken mål",
+     "restaurant": "4faa3a84",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Räktoast m. sesamfrön",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Friterad scampi m. majonnäs",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Wontun Soppa",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Frasig Kycklingfilé",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Stekt Ris på Thailändsk vis",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Stekta Nudlar",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Stekt Ris Kycklingfile",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Stekta Nudlar",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Friterad scampi m. majonnäs",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Räktoast m. sesamfrön",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Frasig Kycklingfilé",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Stekta Dumplings m. kyckling",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Spicy Chicken mål",
+     "restaurant": "4faa3a84",
+     "cuisine": "burgare",
+     "in_test_orders": true
+    },
+    {
+     "name": "Wokad Fläskfilé",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Wontun Soppa",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Friterad Fläskfilé",
+     "restaurant": "7b96a8c0",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer X": {
+   "geohash": "u6scd",
+   "ordered": [
+    {
+     "name": "Halstrad Lax Roll",
+     "restaurant": "a9bd810f",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Halloumiburgare",
+     "restaurant": "aa7ba06b",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "15 Dumplings",
+     "restaurant": "fb428e3d",
+     "cuisine": "asiatiskt",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Tabboule",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Hommus",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Sambousek",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Fatayer",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Patata Harra",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Ardechoke Mogile",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Baba Ghanoush Motabel",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Sahen Mashawi",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Spanech",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Castaletta",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer C": {
+   "geohash": "u6sc9",
+   "ordered": [
+    {
+     "name": "Bacon King",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Majonnäs Dip",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Double Whopper Meal",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Big King XL",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Hamburger",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Double Whopper",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Big King XL Meal",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "ordered_before": true
+    },
+    {
+     "name": "Dubbel Original mål",
+     "restaurant": "097ddd71",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Dubbel Frisco mål",
+     "restaurant": "097ddd71",
+     "cuisine": "burgare",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Double Whopper Meal",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": true
+    },
+    {
+     "name": "Double Whopper",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": true
+    },
+    {
+     "name": "Hamburger",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": true
+    },
+    {
+     "name": "King Wings 6 st",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    },
+    {
+     "name": "Snackbox",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chicken Nuggets 6 st",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    },
+    {
+     "name": "Double Cheeseburger Meal",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    },
+    {
+     "name": "Halloumi Chili Cheese Lover King Meal",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    },
+    {
+     "name": "Husets Pasta",
+     "restaurant": "c45c24d1",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Double Chili Cheese Lover King Meal",
+     "restaurant": "72503173",
+     "cuisine": "burgare",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer M": {
+   "geohash": "u6scq",
+   "ordered": [
+    {
+     "name": "Fläskfilé Oscar",
+     "restaurant": "661c1842",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Tempura Rolls - 10 bitar",
+     "restaurant": "2bde045e",
+     "cuisine": "sushi",
+     "ordered_before": false
+    },
+    {
+     "name": "Milano",
+     "restaurant": "661c1842",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Liten Sushi - 8 bitar",
+     "restaurant": "2bde045e",
+     "cuisine": "sushi",
+     "ordered_before": false
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "661c1842",
+     "cuisine": "pizza",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Ohana Bowl",
+     "restaurant": "c0d67c60",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Bearnaisesås",
+     "restaurant": "f939767a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "f939767a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Grillspett",
+     "restaurant": "f939767a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vitlökssås",
+     "restaurant": "f939767a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola original taste 33 cl",
+     "restaurant": "f939767a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pizzasallad",
+     "restaurant": "f939767a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kung Fu Maki Roll",
+     "restaurant": "95d085e9",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kycklingsallad",
+     "restaurant": "95d085e9",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Fanta 33 cl",
+     "restaurant": "f939767a",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer AA": {
+   "geohash": "u6sc6",
+   "ordered": [
+    {
+     "name": "Kycklingfilé",
+     "restaurant": "0ea7fc38",
+     "cuisine": "indiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Naturellt Naanbröd",
+     "restaurant": "0ea7fc38",
+     "cuisine": "indiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Yakiniku",
+     "restaurant": "8ae611f9",
+     "cuisine": "japanskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Mellan Sushi",
+     "restaurant": "8ae611f9",
+     "cuisine": "japanskt",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Tunacado Sandwich",
+     "restaurant": "f22aa9bf",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vitlöksnaan",
+     "restaurant": "0ea7fc38",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Ceasarsallad-Kyckling",
+     "restaurant": "63bdcb29",
+     "cuisine": "italienskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Carrot Cake",
+     "restaurant": "f22aa9bf",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chicken Tikka Masala-Barn",
+     "restaurant": "0ea7fc38",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kycklingfilé",
+     "restaurant": "0ea7fc38",
+     "cuisine": "indiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Shawarma & falafel",
+     "restaurant": "af6be33f",
+     "cuisine": "mellanöstern",
+     "in_test_orders": false
+    },
+    {
+     "name": "Coca-Cola Zero 33 cl",
+     "restaurant": "af6be33f",
+     "cuisine": "mellanöstern",
+     "in_test_orders": false
+    },
+    {
+     "name": "Salad Olivie",
+     "restaurant": "bffb9f1d",
+     "cuisine": "mellanöstern",
+     "in_test_orders": false
+    },
+    {
+     "name": "Lamm/Kalv",
+     "restaurant": "782103c2",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer AC": {
+   "geohash": "u6sc6",
+   "ordered": [
+    {
+     "name": "Tryffelmayo",
+     "restaurant": "33ff854e",
+     "cuisine": "burgare",
+     "ordered_before": false
+    },
+    {
+     "name": "Chicken Tikka Masala",
+     "restaurant": "192c7f25",
+     "cuisine": "indiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Kebabtallrik med ris",
+     "restaurant": "03d98e76",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Naan",
+     "restaurant": "192c7f25",
+     "cuisine": "indiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Bearnaisesås 5 cl",
+     "restaurant": "03d98e76",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Chicken Burger Meny",
+     "restaurant": "33ff854e",
+     "cuisine": "burgare",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Thai Röd Curry med Kyckling",
+     "restaurant": "ea0ca9c7",
+     "cuisine": "thai",
+     "in_test_orders": false
+    },
+    {
+     "name": "Fralla med Varm Dryck",
+     "restaurant": "75d9e651",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Papea Thod",
+     "restaurant": "a05ebc3f",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Shake Fire Avocado",
+     "restaurant": "a05ebc3f",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Goong Thod",
+     "restaurant": "a05ebc3f",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Äggmacka",
+     "restaurant": "75d9e651",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Apelsinjuice",
+     "restaurant": "75d9e651",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kanelbulle",
+     "restaurant": "75d9e651",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pad Thai",
+     "restaurant": "a05ebc3f",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Phad Thai",
+     "restaurant": "ea0ca9c7",
+     "cuisine": "thai",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer Y": {
+   "geohash": "u6sc2",
+   "ordered": [
+    {
+     "name": "Palak Paneer",
+     "restaurant": "48f41d29",
+     "cuisine": "indiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Lamb Madras",
+     "restaurant": "48f41d29",
+     "cuisine": "indiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Lassuni Naan",
+     "restaurant": "48f41d29",
+     "cuisine": "indiskt",
+     "ordered_before": true
+    },
+    {
+     "name": "Leonardo",
+     "restaurant": "22aeae26",
+     "cuisine": "gatukök",
+     "ordered_before": false
+    },
+    {
+     "name": "Cinderella",
+     "restaurant": "22aeae26",
+     "cuisine": "gatukök",
+     "ordered_before": false
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Palak Paneer",
+     "restaurant": "48f41d29",
+     "cuisine": "indiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Lamb Madras",
+     "restaurant": "48f41d29",
+     "cuisine": "indiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Lassuni Naan",
+     "restaurant": "48f41d29",
+     "cuisine": "indiskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Kebabrulle",
+     "restaurant": "427b969b",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    },
+    {
+     "name": "Mix Spett-Halloumi",
+     "restaurant": "43c85200",
+     "cuisine": "grekiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Korfu",
+     "restaurant": "43c85200",
+     "cuisine": "grekiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Lamb Vindaloo",
+     "restaurant": "48f41d29",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kebabtallrik",
+     "restaurant": "427b969b",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    },
+    {
+     "name": "Blomkål med Bröd",
+     "restaurant": "427b969b",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vegetarisk Mixtallrik",
+     "restaurant": "427b969b",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer F": {
+   "geohash": "u6sbb",
+   "ordered": [
+    {
+     "name": "Kebabtallrik med pommes",
+     "restaurant": "6b0aec8c",
+     "cuisine": "pizza",
+     "ordered_before": false
+    },
+    {
+     "name": "Super American",
+     "restaurant": "6b0aec8c",
+     "cuisine": "pizza",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Den onde",
+     "restaurant": "6b0aec8c",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Super American",
+     "restaurant": "6b0aec8c",
+     "cuisine": "pizza",
+     "in_test_orders": true
+    },
+    {
+     "name": "Fardello",
+     "restaurant": "6b0aec8c",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kebabrulle",
+     "restaurant": "6b0aec8c",
+     "cuisine": "pizza",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kebabrulle",
+     "restaurant": "8f7c731c",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chili Cheese Nuggets 4 stycken",
+     "restaurant": "8f7c731c",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kebabtallrik",
+     "restaurant": "8f7c731c",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vegetariska",
+     "restaurant": "ec992025",
+     "cuisine": "thai",
+     "in_test_orders": false
+    },
+    {
+     "name": "Vårrullar",
+     "restaurant": "4d63a425",
+     "cuisine": "thai",
+     "in_test_orders": false
+    },
+    {
+     "name": "BBQ Chicken Wings",
+     "restaurant": "8acb466a",
+     "cuisine": "gatukök",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer E": {
+   "geohash": "u6scd",
+   "ordered": [
+    {
+     "name": "Delhi Style Butter Chicken + 1 Mango Lassi + 1 Naan",
+     "restaurant": "0d339d6b",
+     "cuisine": "indiskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Svensk burrata med ärtröra och grönkålspesto bowl",
+     "restaurant": "61f89c84",
+     "cuisine": "sallad",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Meze med ärtröra, hummus och myntadressing",
+     "restaurant": "61f89c84",
+     "cuisine": "sallad",
+     "in_test_orders": false
+    },
+    {
+     "name": "Shish Tauk",
+     "restaurant": "395ae0e5",
+     "cuisine": "libanesiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Poké med lax, granatäpplekärnor och misodressing bowl",
+     "restaurant": "61f89c84",
+     "cuisine": "sallad",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kyckling Ceasar med quinoa och Salt Cashewtopping",
+     "restaurant": "61f89c84",
+     "cuisine": "sallad",
+     "in_test_orders": false
+    },
+    {
+     "name": "Koobide Zafrani",
+     "restaurant": "80481ef4",
+     "cuisine": "mellanöstern",
+     "in_test_orders": false
+    },
+    {
+     "name": "Svensk burrata med ärtröra och grönkålspesto bowl",
+     "restaurant": "61f89c84",
+     "cuisine": "sallad",
+     "in_test_orders": true
+    },
+    {
+     "name": "Ceviche Limeño",
+     "restaurant": "70838eb7",
+     "cuisine": "sydamerikanskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Backpackers /Beef",
+     "restaurant": "48a8ee2d",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Portabello med Fetaost och Vitlöksdressing Bowl",
+     "restaurant": "61f89c84",
+     "cuisine": "sallad",
+     "in_test_orders": false
+    },
+    {
+     "name": "Tandoori Chicken Á La Nahid",
+     "restaurant": "c323fb22",
+     "cuisine": "indiskt",
+     "in_test_orders": false
+    }
+   ]
+  },
+  "Demo customer D": {
+   "geohash": "u6sce",
+   "ordered": [
+    {
+     "name": "Taco'bout Mexcellent",
+     "restaurant": "30738de3",
+     "cuisine": "vegetariskt",
+     "ordered_before": false
+    },
+    {
+     "name": "Açai",
+     "restaurant": "30738de3",
+     "cuisine": "vegetariskt",
+     "ordered_before": true
+    }
+   ],
+   "recommended": [
+    {
+     "name": "Açai",
+     "restaurant": "30738de3",
+     "cuisine": "vegetariskt",
+     "in_test_orders": true
+    },
+    {
+     "name": "Peas & Love",
+     "restaurant": "30738de3",
+     "cuisine": "vegetariskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kale Yeah",
+     "restaurant": "30738de3",
+     "cuisine": "vegetariskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Jamaican Me Crazy",
+     "restaurant": "30738de3",
+     "cuisine": "vegetariskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Chicken Mango & Avo Bowl",
+     "restaurant": "bd08c5a3",
+     "cuisine": "kafé",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pad Thai",
+     "restaurant": "6f08e654",
+     "cuisine": "asiatiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Kebabtallrik",
+     "restaurant": "f0ba11e5",
+     "cuisine": "kebab",
+     "in_test_orders": false
+    },
+    {
+     "name": "Bun Cha Gio",
+     "restaurant": "006d7f5b",
+     "cuisine": "vietnam-esiskt",
+     "in_test_orders": false
+    },
+    {
+     "name": "Pad Thai",
+     "restaurant": "29d901ec",
+     "cuisine": "thai",
+     "in_test_orders": false
+    },
+    {
+     "name": "Bun Thit Xao Xa",
+     "restaurant": "006d7f5b",
+     "cuisine": "vietnam-esiskt",
+     "in_test_orders": false
+    }
+   ]
+  }
+ }
+}
