@@ -35,7 +35,8 @@ the window's target period, else `0`. Users with no recommendable target are not
   users; its full pools hold 4,026,200 candidate rows). The final fit uses 870,647 rows from 42,695 user-windows
   (users with a positive in their pool, counted once per window), with a 9.1% positive rate.
 - An experiment training on full pools (all ~4M rows, earlier pool configuration) did not improve
-  validation Recall@10 (0.2253 vs 0.2290 sampled), so sampling was kept.
+  validation Recall@10 (0.2253 vs 0.2290 sampled)
+  (from development experiments; not saved), so sampling was kept.
 
 ## Models compared (fit on A, evaluated on full pools of B, 40,478 users)
 
@@ -48,13 +49,15 @@ the window's target period, else `0`. Users with no recommendable target are not
 | popularity baseline | 0.0588 | 0.0374 | 0.0430 |
 
 - **Selection rule:** the highest validation NDCG@10, which picked HGB. In an earlier run, before the
-  pool was tuned, logistic regression won by 0.0001. Both models are essentially tied, which shows that
+  pool was tuned, logistic regression won by 0.0001
+  (from development experiments; not saved). Both models are essentially tied, which shows that
   the signal is dominated by a few history features.
 - **HGB parameters:** `max_iter=400, learning_rate=0.05, max_leaf_nodes=63, min_samples_leaf=50,
   l2_regularization=1.0`, plus scikit-learn's default early stopping on a 10% split, with `cuisine` as
   a native categorical feature.
 - **Also tried on validation, not adopted:**
-  - within-user rank features: +0.0007 Recall@10, which is noise;
+  - within-user rank features: +0.0007 Recall@10, which is noise
+    (from development experiments; not saved);
   - separate new-user and warm-user models: no gain.
 
 ## New-user strategy

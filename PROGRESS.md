@@ -30,7 +30,7 @@ Resumable log for building the two-stage food recommender (see `docs/spec.md`, s
   - Ranker: HGB vs LogReg on validation (selected by NDCG@10); final refit on windows A+B.
   - New users: ranker did not beat popularity on validation -> cold-start strategy = popularity (`foodrec.coldstart`).
     NOTE: this experiment was motivated after seeing the first test run (archived in `evaluation/archive/v1_*`); the decision used validation numbers.
-  - TEST (45,359 users): two-stage+cold-start ties re-order on Recall@10 (-0.0003 n.s.) / NDCG@10 (+0.0007 n.s.), wins MRR@10 (+0.0030) and new-to-user recall, loses repeat recall.
+  - TEST, earlier run, superseded by the phase 9 results below (kept as history) (45,359 users): two-stage+cold-start ties re-order on Recall@10 (-0.0003 n.s.) / NDCG@10 (+0.0007 n.s.), wins MRR@10 (+0.0030) and new-to-user recall, loses repeat recall.
 - Next: Streamlit app (phase 7), tests (8), docs (9), push (10).
 - Phase 7: `app.py` (9 pages) + `src/foodrec/recommender.py` + `scripts/09_build_serving_artifacts.py`. All pages smoke-tested with streamlit AppTest;
   torch+faiss macOS segfault fixed via OMP_NUM_THREADS=1 in app.py.

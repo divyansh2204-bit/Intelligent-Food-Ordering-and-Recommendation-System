@@ -10,7 +10,7 @@
 |                                   | "new on the menu" list ranked by embedding similarity / cuisine preference|
 
 Why new users skip the ranker: on the validation window the learned ranker did not beat plain local
-popularity for users without history (NDCG@10 0.0327 vs 0.0346), because every user-history feature is
+popularity for users without history (NDCG@10 0.0325 vs 0.0346), because every user-history feature is
 empty for them. See evaluation/ranker_validation.json ("new_user_strategy").
 """
 from __future__ import annotations

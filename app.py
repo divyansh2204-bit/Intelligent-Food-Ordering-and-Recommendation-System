@@ -392,9 +392,12 @@ New users without history get local popularity (the ranker did not beat it for t
     b.metric("Target items", f"{res['n_targets']:,}")
     c.metric("Embedding model", res["embedding_model"].split("/")[-1])
     d.metric("Ranker", res["ranker"].upper())
-    st.info("**Honest summary.** On the official test period the two-stage system *ties* the strong re-order "
-            "baseline on Recall@10 and NDCG@10 (differences not significant), is slightly better on MRR@10 and on "
-            "items new to the user, and slightly worse on exact re-orders. Data is real (DHRD), but this is an "
+    st.info("**Honest summary.** On the official test period the two-stage system does **not** beat the strong "
+            "re-order baseline overall. Paired differences with 95% CIs: Recall@10 is slightly but significantly "
+            "lower (-0.0013 [-0.0025, -0.0001]), NDCG@10 is not significantly different (-0.0004 [-0.0013, +0.0005]), "
+            "and MRR@10 is slightly but significantly higher (+0.0017 [+0.0002, +0.0031]). Recall@10 is significantly "
+            "higher on items new to the user (+0.0038) and significantly lower on exact re-orders (-0.0218). "
+            "Data is real (DHRD), but this is an "
             "offline, implicit-feedback evaluation of one city over 14 days.")
 
     tabs = st.tabs(["Overall", "By segment", "Repeat vs new", "Retrieval", "Ranker", "Data"])

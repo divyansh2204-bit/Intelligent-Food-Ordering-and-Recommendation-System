@@ -38,13 +38,16 @@ See `docs/EVALUATION_METHODOLOGY.md`.
 1. **Profiling** showed the split is a global time cut with 28.9% new test customers and about 30%
    exact re-orders among warm users, which motivated the re-order baseline and segment reporting.
 2. **Embedding choice:** validation candidate recall (MiniLM-L6 0.199 vs multilingual 0.148).
-3. **Previous-vendor candidate source:** validation, 0.255 → 0.299 pool recall.
-4. **Local geohash popularity:** validation, new-user pool recall 0.110 → 0.232.
+3. **Previous-vendor candidate source:** validation, 0.255 → 0.299 pool recall
+   (from development experiments; not saved).
+4. **Local geohash popularity:** validation, new-user pool recall 0.110 → 0.232
+   (from development experiments; not saved).
 5. **Smoke test of the evaluation script on 3,000 test users.** Its retrieval ablation showed FAISS
    hurting the pool. The FAISS cap and re-ordering were then chosen by a **validation** grid search.
 6. **First full test run, archived** as `evaluation/archive/v1_global_ranker_*`. The global ranker was
    worse than popularity for new users. A validation check confirmed the same pattern (0.0327 vs
-   0.0346), so the cold-start strategy uses popularity for new users. Both variants are reported.
+   0.0346) (earlier check, not saved; the saved validation value is 0.0325, ranker_validation.json),
+   so the cold-start strategy uses popularity for new users. Both variants are reported.
 7. **A determinism bug** in popularity tie-breaking (`argpartition` order depended on K) was found by a
    unit test, fixed, and all results regenerated. The numbers in the docs come from this final run.
 

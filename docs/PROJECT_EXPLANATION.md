@@ -48,8 +48,8 @@ validation candidate recall. The English `all-MiniLM-L6-v2` (0.199) beat the mul
 Facebook AI Similarity Search is a library for fast nearest-neighbour search over vectors. With
 L2-normalised vectors, inner product equals cosine similarity, so `IndexFlatIP` gives exact cosine
 search. `IndexIVFFlat` clusters the vectors and searches only a few clusters (approximate search),
-which matters for millions of items. At 78k items exact search is fast enough (about 15 s for 40k
-users), so the default is flat, and IVF is a config switch.
+which matters for millions of items. At 78k items exact search is fast enough, at about 15 s for
+40k users (from development experiments; not saved), so the default is flat, and IVF is a config switch.
 
 ### Candidate retrieval
 The first stage must be *cheap and high-recall*. It only has to get the right items into a pool of
@@ -110,7 +110,10 @@ conversion and order value.
 ## Why the honest result is still useful
 
 In food delivery, "order what you ordered before" is a very strong policy. The data confirms it: 21% of
-test targets are exact repeats, and re-order hits 93% of them. The two-stage system matches that policy
-and adds small, significant gains in MRR and in new-to-user items. It also gives the app what a fixed
+test targets are exact repeats, and re-order hits 93% of them. The two-stage system does not beat
+that policy overall. Its Recall@10 is slightly but significantly lower (0.2315 vs 0.2327), and the NDCG@10
+difference is not significant (0.1955 vs 0.1959). On repeat items it is significantly worse (Recall@10
+0.908 vs 0.930). It has small, significant gains in MRR@10 (0.2359 vs 0.2342) and in Recall@10 on
+new-to-user items (0.0649 vs 0.0610). It also gives the app what a fixed
 rule cannot: constraint handling, explanations, preference-based cold start and semantic search. The
 evaluation shows exactly where the remaining headroom is, namely retrieval of items new to the user.

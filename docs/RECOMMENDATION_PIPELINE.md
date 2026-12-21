@@ -39,15 +39,19 @@
 - **Models compared on the validation window** (history ≤ day 61, targets days 62–75, 27,786 warm
   users). The criterion is FAISS-only candidate recall@100:
 
-| model | FAISS-only candidate recall@100 | on targets new to the user | full-pool recall (warm) |
+| model | FAISS-only candidate recall@100 | on targets new to the user | full-pool recall (warm), earlier pool design† |
 |---|---|---|---|
-| `sentence-transformers/all-MiniLM-L6-v2` | **0.199** | 0.043 | 0.317 |
-| `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` | 0.148 | 0.030 | 0.311 |
+| `sentence-transformers/all-MiniLM-L6-v2` | **0.199** | 0.043 | 0.317† |
+| `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` | 0.148 | 0.030 | 0.311† |
+
+  † Measured with the earlier pool design, before the previous-vendor source, local popularity and the
+  FAISS cap were added (section 3). These are not the recall figures of the final pool.
 
   The English MiniLM-L6 model was selected (`evaluation/embedding_selection.json`). This was
   unexpected, because the names are mostly Swedish. A plausible reason is that many ordered dish names
   are international tokens (*Pad Thai, Margherita, Kebabrulle, Coca-Cola Zero*) for which near-exact
-  lexical overlap matters more than cross-lingual paraphrase. It is also 5× faster.
+  lexical overlap matters more than cross-lingual paraphrase. It is also 5× faster
+  (from development experiments; not saved).
 
 ## 3. Stage 1: candidate retrieval (`foodrec.retrieval.CandidateGenerator`)
 
@@ -64,20 +68,21 @@ cap, and optional cuisine filter. The pool is filled in this order up to `pool_s
 
 **FAISS index:** `IndexFlatIP` (exact inner product, i.e. cosine on normalised vectors) over the 78,257
 item embeddings. `IndexIVFFlat` is supported through `retrieval.index_type: ivf`. At this catalogue size
-exact search takes about 15 s for 40k users, so approximation is not needed. FAISS returns
+exact search takes about 15 s for 40k users (from development experiments; not saved), so approximation is not needed. FAISS returns
 `faiss_search_k = 600` raw neighbours, which are then filtered by the constraint mask.
 
 ### Design changes made on validation data (not on test)
 
 1. **Previous-vendor source added.** Validation candidate recall rose from 0.255 to 0.299 on a 10k-user
-   sample (established users: 0.387 → 0.461).
+   sample (established users: 0.387 → 0.461) (from development experiments; not saved).
 2. **Local (geohash) popularity instead of city-wide popularity.** New-user candidate recall rose from
-   0.110 to 0.232, and Recall@10 from 0.020 to 0.056.
+   0.110 to 0.232, and Recall@10 from 0.020 to 0.056
+   (from development experiments; not saved).
 3. **FAISS capped and re-ordered.** The initial design let similarity-ordered FAISS neighbours fill the
    rest of the pool. On validation, this crowded out better candidates. A grid search over cap
    {0, 10, 30, 100} × order {similarity, popularity} chose a 10-item FAISS slot, where the top-300
    semantic neighbourhood is ordered by local popularity (validation pool recall 0.3834 vs 0.3530
-   uncapped). On test, the full pool reaches 0.3956. Without FAISS it reaches 0.3936, and the initial
+   uncapped) (from development experiments; not saved). On test, the full pool reaches 0.3956. Without FAISS it reaches 0.3936, and the initial
    uncapped design reaches 0.3661.
 
 **Honest consequence:** with only names as content, FAISS contributes little candidate recall. Its role

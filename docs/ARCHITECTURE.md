@@ -72,13 +72,17 @@ add deployment complexity without a benefit at this scale.
 
 ## Performance (Apple Silicon M-series, 16 GB)
 
+Approximate timings (from development experiments; not saved). Two saved runs are the exception: ranker
+training took 184.4 s (`evaluation/ranker_validation.json`) and test evaluation took 149.8 s
+(`evaluation/results.json`).
+
 | step | time |
 |---|---|
 | ingest + validate | ~15 s |
 | SQLite load (741k interactions) | ~7 s |
 | MiniLM-L6 embeddings (78k items, MPS) | ~20 s |
 | multilingual MiniLM-L12 embeddings | ~110 s |
-| ranker training (2 windows, ~40k users each) | ~4 min |
+| ranker training (2 windows, ~40k users each) | ~3 min (saved run: 184.4 s) |
 | test evaluation (45k users, 5 systems, bootstrap) | ~2.5 min |
 | app start-up (artifact load) | ~1–2 s |
 | one recommendation request | ~30–50 ms |

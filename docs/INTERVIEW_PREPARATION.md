@@ -55,9 +55,12 @@ All of it is restricted to an 8 km delivery radius and other explicit constraint
 **8. How did you choose the pool composition?**
 On validation candidate recall, never on test:
 
-- adding the previous-vendor source raised recall from 0.255 to 0.299;
-- geohash popularity doubled new-user recall (0.110 → 0.232);
-- uncapped similarity-ordered FAISS *hurt* (0.353 vs 0.383), so it was capped and re-ordered.
+- adding the previous-vendor source raised recall from 0.255 to 0.299
+  (from development experiments; not saved);
+- geohash popularity doubled new-user recall (0.110 → 0.232)
+  (from development experiments; not saved);
+- uncapped similarity-ordered FAISS *hurt* (0.353 vs 0.383)
+  (from development experiments; not saved), so it was capped and re-ordered.
 
 **9. How is a user represented?**
 As a weighted mean of the embeddings of the items they ordered, with weight
@@ -68,11 +71,11 @@ the mean of cuisine centroid vectors.
 I compared `all-MiniLM-L6-v2` with `paraphrase-multilingual-MiniLM-L12-v2` on validation FAISS-only
 candidate recall@100. The English model won 0.199 to 0.148, even though the names are mostly Swedish.
 Many ordered names are international tokens (*Pad Thai*, *Margherita*), and lexical closeness matters.
-It is also about 5× faster.
+It is also about 5× faster (from development experiments; not saved).
 
 **11. Which FAISS index, and why?**
 `IndexFlatIP` on normalised vectors, i.e. exact cosine search. At 78k × 384 it searches 40k users in
-about 15 s. IVF is available through config for larger catalogues. Feasibility filtering is done after
+about 15 s (from development experiments; not saved). IVF is available through config for larger catalogues. Feasibility filtering is done after
 the search over 600 raw neighbours.
 
 ### Ranking
@@ -179,7 +182,7 @@ real past item → "Similar to …"; local popularity; distance. History-based r
 **29. How does the app avoid retraining?**
 `scripts/09_build_serving_artifacts.py` saves the catalogue, the point-in-time history over all real
 data, cuisine centroids and demo users. The app loads them with `st.cache_resource` in about 1–2 s, and
-a request takes about 30–50 ms.
+a request takes about 30–50 ms (from development experiments; not saved).
 
 **30. What would you do next?**
 1. Add a collaborative candidate source: item-to-item co-occurrence or implicit matrix factorisation
