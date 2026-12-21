@@ -15,21 +15,28 @@ import os
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 
 import json  # noqa: E402
+import sys
 from pathlib import Path
+
+try:  # a fresh clone (Streamlit Community Cloud) has not run `pip install -e .`
+    import foodrec  # noqa: F401
+except ModuleNotFoundError:
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 from sqlalchemy.orm import Session
 
-from foodrec import db
+from foodrec import cloud, db
 from foodrec.cart import Cart
 from foodrec.coldstart import DESCRIPTIONS
 from foodrec.config import load_config
 from foodrec.recommender import GUEST_ID, Prefs, Recommender
 
 st.set_page_config(page_title="Food Ordering & Recommendations", page_icon="🍽️", layout="wide")
-CFG = load_config()
+CLOUD = cloud.enabled()  # FOODREC_CLOUD_DEMO: "1" = live demo from deploy/bundle/, "0" = local pipeline artifacts
+CFG = cloud.cloud_config() if CLOUD else load_config()
 EVAL = CFG.path("eval_dir")
 
 # Fixed categorical colour per system (colour follows the entity, never its rank).
@@ -50,14 +57,22 @@ def artifacts_ready() -> list[str]:
 
 @st.cache_resource(show_spinner="Loading recommender artifacts…")
 def get_recommender() -> Recommender:
-    return Recommender.load(CFG)
+    return cloud.load_recommender(CFG) if CLOUD else Recommender.load(CFG)
 
 
 @st.cache_resource
-def get_engine():
+def get_shared_engine():
     eng = db.make_engine(CFG.path("db_path"))
     db.create_schema(eng)  # no-op if tables exist
     return eng
+
+
+def get_engine():
+    if not CLOUD:
+        return get_shared_engine()
+    if "engine" not in st.session_state:  # one private in-memory copy per visitor
+        st.session_state.engine = cloud.visitor_engine(CFG.path("db_path"))
+    return st.session_state.engine
 
 
 @st.cache_resource(show_spinner="Loading the sentence-transformer for semantic search…")
@@ -137,7 +152,7 @@ demo = Recommender.demo_users(CFG)
 st.sidebar.title("🍽️ Food Ordering")
 st.sidebar.caption("Real DHRD Stockholm menus · simulated ordering · no payments")
 labels = [d["label"] for d in demo]
-choice = st.sidebar.selectbox("Demo user", labels, index=1)
+choice = st.sidebar.selectbox("Demo customer" if CLOUD else "Demo user", labels, index=1)
 user = demo[labels.index(choice)]
 uid = user["customer_id"]
 if uid == GUEST_ID:
@@ -157,6 +172,11 @@ st.sidebar.markdown(f"**Cart:** {cart().n_items} item(s), {price_txt(cart().tota
 PAGES = ["Home", "Restaurants", "Search", "Recommendations", "Cart", "Checkout", "Order history", "Preferences",
          "Model insights"]
 page = st.sidebar.radio("Navigate", PAGES, label_visibility="collapsed")
+if CLOUD:
+    st.info("Live demo with 30 relabelled real customers from the DHRD Stockholm dataset. "
+            "Recommendations are computed live by the trained model.")
+    st.sidebar.caption("Your cart, preferences and simulated orders are private to this visit. "
+                       "They are kept in memory only and reset when you reload the page or the app restarts.")
 
 
 # ---------------------------------------------------------------------------------------------
@@ -225,7 +245,9 @@ def page_search():
             vec = get_text_model().encode([text], normalize_embeddings=True)[0]
             df = rec.search_by_vector(vec, geohash, Prefs(tuple(cz), True, maxp if maxp < 1 else None, prefs.max_distance_km), k=30)
         except Exception as e:  # model download unavailable etc.
-            st.warning(f"Semantic search unavailable ({e}); falling back to keyword search.")
+            st.warning("The semantic search model could not be downloaded or loaded right now. "
+                       "Showing normal keyword search results instead." if CLOUD else
+                       f"Semantic search unavailable ({e}); falling back to keyword search.")
             semantic = False
     if not (semantic and text):
         with session() as s:
@@ -257,6 +279,28 @@ def page_recommendations():
         pick = st.selectbox("Similar to", df.name.tolist())
         pid = df.loc[df.name == pick, "product_id"].iat[0]
         item_list(rec.similar_items(pid, geohash, k=5), "similar")
+    if CLOUD:
+        held_out_panel()
+
+
+def held_out_panel():
+    held = cloud.held_out(CFG)
+    h = held.get("customers", {}).get(uid)
+    with st.expander("Held-out test orders: what this customer actually ordered"):
+        if h is None:
+            st.caption("No held-out test orders for this customer.")
+            return
+        a, b = held["test_days"]
+        st.caption(f"Saved offline comparison. The top 10 here was computed from days 0-{held['history_end_day']} only, "
+                   f"for area `{h['geohash']}`, and is compared with the orders of days {a}-{b}. The live list above uses "
+                   f"all days 0-{b}, so it has already seen these orders and must not be scored against them.")
+        c1, c2 = st.columns(2)
+        c1.markdown("**Held-out test orders**")
+        c1.dataframe(pd.DataFrame(h["ordered"]), hide_index=True, width="stretch")
+        c2.markdown("**Top 10 recommended before those orders**")
+        c2.dataframe(pd.DataFrame(h["recommended"]), hide_index=True, width="stretch")
+        hits = sum(r["in_test_orders"] for r in h["recommended"])
+        st.write(f"{hits} of the 10 recommended items were ordered; {len(h['ordered'])} distinct items were ordered in total.")
 
 
 def page_cart():
@@ -342,7 +386,7 @@ def page_preferences():
     use_price = st.checkbox("Limit relative price", value=p["max_relative_price"] is not None)
     price = st.slider("Max relative price", 0.05, 1.0, float(p["max_relative_price"] or 0.6), 0.01, disabled=not use_price)
     dist = st.slider("Max delivery distance (km)", 1.0, 15.0, float(p["max_distance_km"] or CFG["retrieval"]["feasibility_km"]), 0.5)
-    ghs = sorted(set(rec.hist.user_last_geohash.astype(str)))
+    ghs = cloud.locations(rec) if CLOUD else sorted(set(rec.hist.user_last_geohash.astype(str)))
     loc = st.selectbox("Location (geohash)", ghs, index=ghs.index(geohash) if geohash in ghs else 0)
     if st.button("Save preferences", type="primary"):
         with session() as s:
@@ -371,6 +415,9 @@ def bar_with_ci(summ: pd.DataFrame, metric: str, segment: str = "all") -> go.Fig
 
 def page_insights():
     st.title("Model insights")
+    if CLOUD:
+        st.caption("Saved results: offline evaluation on the test window (45,359 customers). Not computed live.")
+        st.warning("The two-stage system does not beat the simple re-order baseline overall.")
     res_p, summ_p = EVAL / "results.json", EVAL / "results_summary.csv"
     if not summ_p.exists():
         st.warning("Run `python scripts/08_evaluate.py` to produce evaluation results.")
