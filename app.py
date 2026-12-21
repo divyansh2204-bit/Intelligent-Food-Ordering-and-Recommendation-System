@@ -291,13 +291,14 @@ def held_out_panel():
             st.caption("No held-out test orders for this customer.")
             return
         a, b = held["test_days"]
-        st.caption(f"Saved offline comparison. The top 10 here was computed from days 0-{held['history_end_day']} only, "
-                   f"for area `{h['geohash']}`, and is compared with the orders of days {a}-{b}. The live list above uses "
-                   f"all days 0-{b}, so it has already seen these orders and must not be scored against them.")
+        st.caption(f"**This is not the live recommendation.** It is a saved list, computed from days "
+                   f"0-{held['history_end_day']} only (before the test window) for area `{h['geohash']}`, compared with what "
+                   f"the customer ordered in the test window (days {a}-{b}). The live list above uses all days 0-{b}, so it "
+                   "has already seen these orders and must not be scored against them.")
         c1, c2 = st.columns(2)
-        c1.markdown("**Held-out test orders**")
+        c1.markdown(f"**Held-out test orders (days {a}-{b})**")
         c1.dataframe(pd.DataFrame(h["ordered"]), hide_index=True, width="stretch")
-        c2.markdown("**Top 10 recommended before those orders**")
+        c2.markdown(f"**Saved top 10 from days 0-{held['history_end_day']} (not live)**")
         c2.dataframe(pd.DataFrame(h["recommended"]), hide_index=True, width="stretch")
         hits = sum(r["in_test_orders"] for r in h["recommended"])
         st.write(f"{hits} of the 10 recommended items were ordered; {len(h['ordered'])} distinct items were ordered in total.")

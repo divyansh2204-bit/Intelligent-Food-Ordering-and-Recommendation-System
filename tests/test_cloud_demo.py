@@ -228,6 +228,18 @@ def test_picker_shows_only_demo_labels():
     assert all(o.startswith("Demo customer ") for o in opts[1:])
 
 
+def test_held_out_panel_is_labelled_as_saved_not_live():
+    held = cloud.held_out(CFG)
+    assert held["history_end_day"] == 75 and held["test_days"] == [76, 89]
+    at = app()
+    at.sidebar.selectbox[0].select_index(next(i for i, d in enumerate(DEMO) if d["customer_id"] in held["customers"])).run()
+    go(at, "Recommendations")
+    text = next(c.value for c in at.caption if "saved list" in c.value)
+    assert "This is not the live recommendation." in text
+    assert "computed from days 0-75 only (before the test window)" in text
+    assert "**Saved top 10 from days 0-75 (not live)**" in [m.value for m in at.markdown]
+
+
 def test_new_customer_with_preferences():
     at = app()
     at.sidebar.selectbox[0].select_index(0).run()
